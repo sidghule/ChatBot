@@ -5,8 +5,6 @@ import { Server } from "socket.io";
 import { getCoordinates } from "./Location.js";
 import { getRoadDistanceKm } from "./Distance.js";
 import { calculatePrice } from "./Price.js";
-// import openai from "./openai.js";
-// import groq from "./groq.js";
 import Groq from "groq-sdk";
 import dotenv from "dotenv";
 dotenv.config();
